@@ -3,11 +3,9 @@
 **Forjada pela NSC Studios — Lucas Nascimento (NSC), Taubaté, São Paulo, Brasil.**
 **Texto de licença criado em 2026-12-11. Aplicação a códigos a critério do licenciador.**
 
-Esta é uma licença proprietária de propriedade da NSC Studios, forjada no
-mesmo nível permissivo da classe de licenças MIT e Unicode-3.0, com um
-acréscimo deliberado que essas licenças não carregam: suporte completo e
-explícito à manutenção e à reparabilidade do código. Todo licenciado recebe
-o mesmo nível de direitos. Não há tiers.
+Esta é uma licença proprietária de propriedade da NSC Studios, forjada com
+suporte completo e explícito à manutenção e à reparabilidade do código.
+Todo licenciado recebe o mesmo nível de direitos. Não há tiers.
 
 Versão em inglês: `NSC-EGALITARIAN-PROPRIETARY-LICENSE-v1.0.md`. Em caso de
 divergência de interpretação, o texto em inglês governa internacionalmente e

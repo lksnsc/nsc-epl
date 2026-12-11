@@ -3,10 +3,10 @@
 The proprietary license of **NSC Studios** — Lucas Nascimento (NSC),
 Taubaté, São Paulo, Brazil. Forged 2026-12-11.
 
-A permissive license at the same level as the MIT and Unicode-3.0 class —
-use, copy, modify, distribute, and sell, including commercially, with no
-royalty and no copyleft — with one deliberate addition: **complete,
-explicit support for maintenance and reparability of the code**. Every
+A permissive proprietary license — use, copy, modify, distribute, and
+sell, including commercially, with no royalty and no copyleft — with
+**complete, explicit support for maintenance and reparability of the
+code**. Every
 licensee receives the same level of rights. There are no tiers.
 
 ## Files
