@@ -1,0 +1,149 @@
+# NSC Egalitarian Proprietary License (NSC-EPL) v1.0
+
+**Forged by NSC Studios — Lucas Nascimento (NSC), Taubaté, São Paulo, Brazil.**
+**License text created 2026-12-11. Application to codebases at the licensor's discretion.**
+
+This is a proprietary license owned by NSC Studios, forged at the same
+permissive level as the MIT and Unicode-3.0 class of licenses, with one
+deliberate addition those licenses do not carry: complete, explicit support
+for maintenance and reparability of the code. Every licensee receives the
+same level of rights. There are no tiers.
+
+---
+
+## 1. Definitions
+
+- **Licensor** means NSC Studios, the copyright owner of the Software.
+- **Software** means the code, documentation, and associated files licensed
+  under this License, in source or binary form.
+- **Licensee** means any person or entity exercising rights under this License.
+- **Maintenance** means keeping the Software working: updating, patching,
+  auditing, debugging, porting, adapting to new hardware or environments, and
+  applying security fixes.
+- **Repair** means diagnosing and correcting defects, restoring function after
+  failure, damage, or incompatibility, and replacing or reworking parts of the
+  Software so it works again.
+
+## 2. Copyright grant — equal level for everyone
+
+Subject to the conditions in Section 6, the Licensor grants every Licensee a
+perpetual, worldwide, royalty-free, non-exclusive license to use, copy,
+modify, merge, publish, distribute, sublicense, and sell copies of the
+Software, in whole or in part, for any purpose, including commercial purposes.
+
+This grant is **egalitarian**: the same rights, at the same level, are granted
+to every Licensee. The Licensor does not grant tiered, discriminatory, or
+field-of-use-restricted versions of this License for the same Software.
+
+Ownership is not transferred. The Software remains the proprietary work of
+NSC Studios; this License grants rights of use, not title.
+
+## 3. Patent grant
+
+The Licensor grants every Licensee a perpetual, worldwide, royalty-free,
+non-exclusive patent license to make, use, sell, offer to sell, import, and
+otherwise transfer the Software, covering patent claims licensable by the
+Licensor that are necessarily infringed by the Software as licensed. If a
+Licensee institutes patent litigation alleging that the Software infringes a
+patent, that Licensee's patent license under this Section terminates.
+
+## 4. Maintenance and reparability — complete support
+
+Maintenance and repair are first-class rights under this License, not
+tolerated exceptions.
+
+4.1 **Right to maintain and repair.** Every Licensee may maintain and repair
+the Software, directly or through independent repair providers of the
+Licensee's choice, without voiding this License and without needing further
+permission from the Licensor.
+
+4.2 **Access for maintenance and repair.** The Licensor shall make available,
+for Software licensed under this License: the corresponding source code or a
+written offer of it; build instructions sufficient to rebuild the Software;
+maintenance and repair documentation; and information needed to diagnose
+defects and apply fixes. Where the Software is distributed only in binary
+form, the offer of source and documentation shall remain available for at
+least three years from distribution.
+
+4.3 **No anti-repair measures.** Neither the Licensor nor any distributor may
+apply technological measures, contractual terms, or technical locks whose
+purpose or effect is to prevent maintenance or repair permitted by this
+License. Security mechanisms that protect users and data are permitted only
+insofar as they do not block the owner or the owner's chosen repair provider
+from maintaining and repairing the Software.
+
+4.4 **Repair modifications.** Modifications made for maintenance or repair may
+be used, copied, and shared for maintenance and repair purposes, including
+with other owners and independent repair providers, under the terms of this
+License.
+
+4.5 **Support commitment.** The Licensor commits to maintenance support in the
+form of documentation, source access, build and repair information, and
+availability of fixes the Licensor produces. This commitment is to
+information and reparability, so that the Software can always be maintained —
+by the Licensor, by the owner, or by an independent provider. It does not by
+itself create an obligation of unlimited free labor or of support for
+modifications the Licensor did not make.
+
+4.6 **Survival of repair rights.** Rights under this Section for a lawfully
+obtained copy survive termination of other rights under Section 8, except
+where termination results from the Licensee's own infringement of the
+Licensor's rights in that same copy.
+
+## 5. No copyleft, no royalty
+
+This License imposes no copyleft obligation, no royalty, and no obligation to
+offer source code of a Licensee's own separate works. The only source and
+documentation obligations are the Licensor's own commitments in Section 4.2
+for Software the Licensor licenses under this License.
+
+## 6. Conditions
+
+The grants in Sections 2–4 are subject to the following conditions:
+
+6.1 The copyright notice of NSC Studios and this License notice shall be
+included in all copies or substantial portions of the Software, in the
+Software itself or in associated documentation.
+
+6.2 The name of NSC Studios, the name of the Licensor, and the names of
+contributors may not be used to endorse or promote products derived from the
+Software without prior written permission. This License grants no trademark
+rights.
+
+## 7. Warranty disclaimer and liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR
+ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE,
+EXCEPT WHERE SUCH LIMITATION IS NOT PERMITTED BY APPLICABLE LAW.
+
+The disclaimer in this Section does not reduce the maintenance and
+reparability rights and commitments in Section 4.
+
+## 8. Termination
+
+If a Licensee breaches this License, the Licensor may terminate that
+Licensee's rights upon written notice, unless the breach is cured within
+thirty days of notice. Termination does not affect the rights of other
+Licensees, nor the survival rule in Section 4.6.
+
+## 9. General
+
+9.1 This License is governed by the laws of Brazil, without regard to
+conflict-of-law rules, except where mandatory consumer or repair law of the
+Licensee's jurisdiction grants greater rights, in which case those greater
+rights prevail.
+
+9.2 If any provision of this License is held unenforceable, the remaining
+provisions continue in full effect.
+
+9.3 This License is the entire agreement between Licensor and Licensee for
+the Software it covers. The Licensor may publish later versions of this
+License; a Licensee may use the Software under the version received or any
+later version, at the Licensee's option.
+
+---
+
+Copyright (c) 2026 NSC Studios — Lucas Nascimento (NSC). All rights reserved,
+except as granted above.
